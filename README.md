@@ -10,11 +10,11 @@ I enjoy understanding how systems work, experimenting with new approaches, and b
 
 ## 🚀 What I'm Working On
 
-- **AI Harness Engineering** — Exploring multi-agent orchestration, persistent memory, task planning, and human-in-the-loop development workflows.
-- **Open Source** — Discovering, testing, building, and contributing to developer tools and software projects.
-- **AI-Powered Applications** — Experimenting with LLMs, AI agents, and intelligent automation.
-- **Software Architecture** — Designing maintainable applications and improving development workflows.
-- **Self-Hosting & Homelab** — Exploring infrastructure, containerization, networking, and deployment.
+- **AI Harness Engineering** Exploring multi-agent orchestration, persistent memory, task planning, and human-in-the-loop development workflows.
+- **Open Source** Discovering, testing, building, and contributing to developer tools and software projects.
+- **AI-Powered Applications** Experimenting with LLMs, AI agents, and intelligent automation.
+- **Software Architecture** Designing maintainable applications and improving development workflows.
+- **Self-Hosting & Homelab** Exploring infrastructure, containerization, networking, and deployment.
 
 ## 🛠️ Tech Stack
 
@@ -37,26 +37,6 @@ I enjoy understanding how systems work, experimenting with new approaches, and b
 - n8n
 - Multi-Agent Systems
 - Harness Engineering
-
-## 💻 Projects
-
-### Zaanndou
-A conversational commerce ecosystem connecting buyers and sellers, with dedicated tools for businesses, product discovery, and digital storefronts.
-
-### MyKiddVision
-An intelligent personal dashboard designed to organize projects, finances, tasks, goals, and everyday information.
-
-### Personal AI Harness
-An experimental development environment focused on orchestrating AI coding agents, organizing missions, maintaining project memory, and integrating human validation.
-
-### TV OS Ultimate
-An experimental custom TV interface and local infrastructure project for LG webOS.
-
-### Bk Momo
-A digital wallet and mobile money platform concept designed for African markets.
-
-### Desny Express
-A web-based travel and agency management solution.
 
 ## 🌱 Currently Exploring
 
